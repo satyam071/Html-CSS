@@ -1,0 +1,28 @@
+#divone{
+    height: 400px;
+    width: 100px;
+    background-color: aqua;
+    
+    
+}
+#red{
+    margin: 25px 0px 25px 0px;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 50%;
+}
+#yellow{
+    margin: 0px 0px 25px 0px;
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+#green{
+    margin: 0px 0px 25px 0px;
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+}

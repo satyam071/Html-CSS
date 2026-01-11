@@ -1,0 +1,16 @@
+/* *{
+    color: pink;
+} */
+body{
+    background-color: black;
+}
+h1{
+    color: red;
+}
+p{
+    color: blue;
+}
+button{
+    color: brown;
+    background-color: aqua;
+}

@@ -1,0 +1,19 @@
+#divone{
+    height: 300px;
+    background-color: pink;
+    width: 400px;
+    /* border-width: 5px;
+    border-style: dashed;
+    border-color: blueviolet; */
+    text-align: center;
+    border: 5px dashed rgb(135, 112, 156);
+    border-radius: 5px;
+    padding:5px 5px 5px 5px;
+    margin: 5px 10px 5px 10px;
+}
+h1{
+    width: 400px;
+    height: 100px;
+    background-color:aqua;
+    text-align: center;
+}

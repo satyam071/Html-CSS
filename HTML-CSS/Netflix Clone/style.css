@@ -1,0 +1,405 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Montserrat', sans-serif;
+
+}
+body{
+        background-color: rgb(23, 23, 23);
+}
+/* HEADER */
+/* Netflix logo */
+.nav-bar{
+    height: 60px;
+    padding: 16px 32px 16px 32px;
+    background:transparent;
+    backdrop-filter: blur(5px);
+    top: 0px;
+    display: flex;
+    justify-content: space-around;
+
+    
+}
+.logo{
+    height: 45px;
+    width: 160px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.netflix-button{
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
+.netflix-button button,.button-more ,.end-button{
+    background-color: white;
+    border-radius: 100px;
+    border: none;
+    font-weight: bold;
+    padding: 5px 20px;
+    height: 40px;
+}
+
+/* This is nav 2 used of episodes, and all  */
+.nav-two{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+  
+    
+}
+.fixed-bar{
+    background-color:rgb(43, 31, 12);
+    backdrop-filter: blur(5px);
+    /* border: 2px solid white; */
+    border-radius: 100px;
+    padding: 10px 25px;
+    position: fixed;
+    top: 102px;
+    box-shadow:  0 4px 5px rgba(0,0,0,0.3);
+}
+.nav-two a{
+      margin-right: 15px;
+      text-decoration: none;
+      color: rgb(233, 219, 219);
+}
+
+
+/* This is the main body */
+/* This is main poster cards */
+
+.main-card-slide{
+    height: 550px;
+    background-size: cover;
+    margin: 0px 50px 50px 50px;
+    border-radius: 20px;
+    box-shadow:  10px 4px 5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+
+}
+.main-card-slide-content-logo{
+    height: 92px;
+    width: 195px;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+.main-card-slide-content{
+    height: 200px;
+    width: 400px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.main-card-slide-content-logo-netflix{
+    width: 80px;
+    height: 24px;
+ 
+ 
+}
+.main-card-slide-content-button button{
+    margin: 5px 0px 5px 0px;
+}
+.main-card-slide-content p{
+    font-size: 0.85rem;
+    color: white;
+
+}
+
+/* NAVIGATING BUTTONS */
+.main-card-slide-navbuttons{
+    display: flex;
+    
+    margin: 0px 75px  45px 0px;
+}
+.main-card-slide-navbuttons .button i{
+    margin-right: 15px;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid rgb(124, 121, 121);
+}
+/* Title Card */
+.title-card{
+    margin: 0px 50px 50px 50px;
+    border-radius: 20px;
+    box-shadow:  10px 4px 5px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    color: white;
+    height: 180px;
+}
+.card-title{
+    width: 64%;
+}
+.ep-info,ul{
+    display: flex;
+    font-size: 0.85rem;
+
+}
+.ep-info ul li{
+        margin-left: 25px;
+}
+.ep-heading , .ep-info , .ep-discription{
+    margin: 20px 35px 20px 35px;
+}
+.ep-starring{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 140px;
+    padding: 20px 35px 40px 35px;
+}
+.ep-starring p{
+    font-size: 0.75rem;
+}
+
+/* TRAILER SECTION */
+.section-trailers{
+        height: 280px;
+
+        margin: 0px 50px 0px 50px;
+        box-shadow: 10px 4px 5px rgba(0, 0, 0, 0.3);
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+
+
+}
+
+.section-trailers-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    /* width: 80%; */
+    margin: 0px 10px 0px 10px;
+
+} 
+
+.trailer{
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 260px;
+    height: 150px;
+}
+.section-trailers-cards ul{
+    display: block;
+}
+.section-trailers-heading{
+    color: white;
+    font-size: 1.5rem;
+    margin: 20px 0px 20px 30px ;
+}
+.section-trailers h2 {
+    color: white;
+    font-size: 0.95rem;
+    margin: 10px 0px 20px 0px ;
+     
+
+}
+
+/* EPISODES SECTION */
+.section-episodes{
+    color: white;
+    width: 92%;
+    height: 350px;
+    box-sizing: border-box;
+    margin: 20px 50px 0px 50px;
+
+
+}
+.section-episodes h2{
+    margin: 20px 0px 10px 20px;
+}
+.section-episodes-cards{
+    display: flex;
+
+    justify-content: space-evenly;
+    width: 100%;
+    margin: 0px ;
+    
+}
+.section-episodes-cards-content{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 250px;
+    margin: 15px;
+    padding: 25px;
+    box-shadow: 10px 4px 5px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    
+
+
+}
+.section-episodes-cards-content img{
+    width: 100%;
+}
+.section-episodes-cards-content h3{
+    font-size: 1rem;
+    margin: 5px 0px 0px 0px;
+}
+.section-episodes-cards-content p{
+    font-size: .75rem;
+    color: rgb(198, 198, 198);
+    margin: 5px 0px 0px 0px;
+}
+.section-moredetails{
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.section-moredetails-cards{
+   display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 232px;
+    margin: 0px 0px 0px 0px;
+}
+.about , .language , .Cast{
+        width: 320px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 15px;
+}
+.about p , .language p , .Cast p{
+    margin-bottom: 15px;
+    font-size: 0.85rem ;
+    color: rgb(198, 198, 198);
+}
+
+
+.section-moredetails h2{
+    margin: 25px 0px 26px 60px;
+
+}
+
+
+/* YOU MIGHT LIKE SECTION */
+.section-youmightlike{
+    color: white;
+}
+.section-youmightlike h2{
+    margin: 20px 0px 20px 60px; 
+}
+.section-youmightlike-cards{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section-youmightlike-cards .poster{
+
+    height: 300px;
+    width: 216px;
+    margin: 10px;
+   border-radius: 20px;
+}
+
+.poster{
+    background-size: contain;
+    background-repeat: no-repeat;
+    /* height: 290px;
+    width: 260px; */
+}
+
+/* SUBSCRIPTION PLAN ON NETFLIX */
+.section-moredetails-cards .mobile, .basic, .standard, .premium{
+    width: 250px;
+    height: 200px;
+    /* background-color: blue; */
+    margin: 0px;
+}
+.mobile h4 ,.mobile ul ,
+.basic h4,.basic ul,
+.standard h4,.standard  ul,
+.premium h4,.premium  ul{
+    display: block;
+    margin: 10px;
+}
+
+.mobile ul li,
+.basic ul li,
+.standard ul li,
+.premium ul li{
+     list-style-type: "✔  ";
+     margin: 0px 0px 0px 15px;
+}
+
+.mobile h5,
+.basic h5,
+.standard h5,
+.premium h5{
+     font-size: 1.3rem;
+    margin: 10px 0px 0px 10px;
+}
+/* 
+DISCOVER LABEL */
+.discover-next-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.discover-next{
+    /* display: flex;
+    justify-content: space-between; */
+    height: 35px;
+    color: white;
+    margin: 20px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+}
+
+
+/* FOOTOR INFORMATION */
+
+.footer-info{
+    color: white;
+    height: 485px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.footer-info-more{
+    height: 170px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer-info p{
+        margin-left: 120px;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+}
+.section1 ul {
+    display: block;
+}
+.section1 ul li{
+        margin: 5px 0px 5px 0px;
+        list-style: none;
+
+}
+.end-button{
+    width: 95px;
+    padding: 10px;
+        margin-left: 120px;
+}

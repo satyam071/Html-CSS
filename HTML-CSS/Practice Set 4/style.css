@@ -1,0 +1,11 @@
+div{
+    height: auto;
+    width: auto;
+    display: inline-block;
+    background-image: url(design1.jpg);
+    background-size: cover;
+    color: white;
+    position: fixed;
+    right: 0px;
+
+}
